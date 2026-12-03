@@ -88,3 +88,26 @@ footer {
 .info-box p {
     margin: 0;
 }
+section {
+    overflow: hidden;
+}
+.about-img {
+    float: left;
+    width: 45%;
+    margin-right: 25px;
+    border: 1px solid #d9c7ae;
+}
+.story-text {
+    float: left;
+    width: 45%;
+    margin-left: 25px;
+    margin-top: 100px;
+    padding-left: 20px;
+    border-left: 3px solid #e8c08a; 
+}
+
+.story-text p {
+    font-size: 18px;
+    line-height: 1.8;
+    margin: 0 0 15px 0;
+}
