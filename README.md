@@ -18,3 +18,7 @@ Use the navigation menu to explore:
 - Lookbook
 - About Us
 - Contact Us
+### 5.Name of Group members:
+-Sehar Fatima
+-Arooj Fatima
+-Ume Farwa
