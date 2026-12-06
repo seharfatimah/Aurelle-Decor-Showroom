@@ -19,6 +19,6 @@ Use the navigation menu to explore:
 - About Us
 - Contact Us
 ### 5.Name of Group members:
--Sehar Fatima
--Arooj Fatima
--Umme Farwa
+-Sehar Fatima (26F-0681)
+-Arooj Fatima (26F-0753)
+-Umme Farwa   (26F-0706)
